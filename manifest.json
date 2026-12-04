@@ -1,0 +1,27 @@
+{
+ "name": "Stackora",
+ "short_name": "Stackora",
+ "description": "منصة تعليم البرمجة الاحترافية",
+ "lang": "ar",
+ "dir": "rtl",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#050d24",
+ "theme_color": "#050d24",
+ "start_url": "./index.html",
+ "scope": "./",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Stackora | منصة تعليم البرمجة الاحترافية</title>
+    <meta name="theme-color" content="#050d24" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Stackora" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="assets/icon-192.png" />
+    <link rel="icon" href="assets/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===================== HOME ===================== -->
+    <div id="home">
+      <nav>
+        <div class="wrap">
+          <div class="brand">
+            <img src="assets/icon.png" alt="" /><b>STACK<span>ORA</span></b>
+          </div>
+          <div class="links">
+            <a href="#home" class="act">الرئيسية</a
+            ><a href="#courses">الكورسات</a><a href="#about">حول المنصة</a
+            ><a href="#contact">تواصل معنا</a>
+          </div>
+          <button class="btn-login" id="btnAdmin">
+            <svg class="i" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></svg
+            >دخول
+          </button>
+        </div>
+        <div class="mlinks">
+          <a href="#home">الرئيسية</a><a href="#courses">الكورسات</a
+          ><a href="#access">تسجيل الدخول</a><a href="#contact">تواصل معنا</a>
+        </div>
+      </nav>
+
+      <section class="hero" id="about">
+        <div class="wrap">
+          <div class="hero-txt">
+            <div class="hi">مرحباً بك في</div>
+            <div class="big">STACK<span>ORA</span></div>
+            <h2>منصة تعليم البرمجة الاحترافية</h2>
+            <p class="tag">تعلم .. طور مهاراتك .. ابن مستقبلك</p>
+            <div class="feats">
+              <div>
+                <svg class="i" viewBox="0 0 24 24">
+                  <path d="M4 14v-2a8 8 0 0116 0v2" />
+                  <rect x="3" y="14" width="4" height="6" rx="1" />
+                  <rect x="17" y="14" width="4" height="6" rx="1" /></svg
+                >دعم فني<br />مستمر
+              </div>
+              <div>
+                <svg class="i" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="12" rx="2" />
+                  <path d="M8 20h8M12 16v4M9 10l2 2 4-4" /></svg
+                >شهادات معتمدة
+              </div>
+              <div>
+                <svg class="i" viewBox="0 0 24 24">
+                  <path d="M7 4l13 8-13 8z" fill="currentColor" /></svg
+                >دروس<br />عالية الجودة
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <div class="sec-title" id="courses">
+          <svg class="i" viewBox="0 0 24 24">
+            <path d="M2 9l10-5 10 5-10 5z" />
+            <path d="M6 11v5c3 3 9 3 12 0v-5" /></svg
+          >اختر من بين كورساتنا
+        </div>
+        <div class="courses" id="cgrid"></div>
+
+        <div class="access" id="access">
+          <h3>
+            <svg class="i" viewBox="0 0 24 24">
+              <rect
+                x="4"
+                y="11"
+                width="16"
+                height="10"
+                rx="2"
+                fill="currentColor"
+              />
+              <path d="M8 11V7a4 4 0 018 0v4" /></svg
+            >للوصول إلى المحتوى، يرجى إدخال بياناتك
+          </h3>
+          <form id="f0">
+            <div class="frow">
+              <div class="fld">
+                <svg class="i" viewBox="0 0 24 24">
+                  <path d="M2 9l10-5 10 5-10 5z" /></svg
+                ><select id="a_course" required></select>
+              </div>
+              <div class="fld">
+                <svg class="i" viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></svg
+                ><input
+                  id="a_name"
+                  placeholder="الاسم بالكامل"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="fld">
+                <svg class="i" viewBox="0 0 24 24">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" /></svg
+                ><input
+                  id="a_mail"
+                  type="email"
+                  placeholder="البريد الإلكتروني"
+                  required
+                  autocomplete="email"
+                  dir="ltr"
+                  style="text-align: right"
+                />
+              </div>
+              <div class="fld">
+                <svg class="i" viewBox="0 0 24 24">
+                  <path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z" /></svg
+                ><input
+                  id="a_code"
+                  placeholder="الكود المرسل لك"
+                  required
+                  dir="ltr"
+                  style="text-align: right"
+                />
+              </div>
+            </div>
+            <button class="go" type="submit">
+              دخول إلى المنصة
+              <svg class="i" viewBox="0 0 24 24">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" />
+              </svg>
+            </button>
+            <div class="err" id="a_err"></div>
+          </form>
+        </div>
+      </div>
+
+      <footer id="contact">
+        <div class="wrap">
+          <div class="fl">
+            <img src="assets/logo.jpg" alt="Stackora" />
+            <div
+              style="width: 1px; height: 50px; background: var(--line)"
+            ></div>
+          </div>
+          <div class="mid">Stackora .. طريقك نحو الاحتراف يبدأ من هنا 🚀</div>
+          <div class="soc">
+            <a href="#" aria-label="YouTube"
+              ><svg class="i" viewBox="0 0 24 24">
+                <rect x="2" y="6" width="20" height="12" rx="4" />
+                <path d="M10 9l5 3-5 3z" fill="currentColor" /></svg
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><svg class="i" viewBox="0 0 24 24">
+                <path
+                  d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"
+                /></svg
+            ></a>
+            <a href="#" aria-label="Telegram"
+              ><svg class="i" viewBox="0 0 24 24">
+                <path d="M22 3L2 11l7 2 2 7 3-5 5 4z" /></svg
+            ></a>
+            <a href="#" aria-label="WhatsApp"
+              ><svg class="i" viewBox="0 0 24 24">
+                <path d="M3 21l1.6-5A9 9 0 1112 21a9 9 0 01-4.4-1.1z" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="copy">© 2026 Stackora. جميع الحقوق محفوظة</div>
+      </footer>
+    </div>
+
+    <!-- student course modal -->
+    <div class="ov hidden" id="cmodal">
+      <form class="modal" id="f1">
+        <button type="button" class="x" id="cmx">×</button>
+        <h3 id="cm_t">تسجيل الدخول للكورس</h3>
+        <div class="sub">أدخل بياناتك وسيتم مراجعة طلبك</div>
+        <div class="fld">
+          <svg class="i" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></svg
+          ><input id="c_name" placeholder="الاسم بالكامل" required />
+        </div>
+        <div class="fld">
+          <svg class="i" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" /></svg
+          ><input
+            id="c_mail"
+            type="email"
+            placeholder="البريد الإلكتروني"
+            required
+            dir="ltr"
+            style="text-align: right"
+          />
+        </div>
+        <div class="fld">
+          <svg class="i" viewBox="0 0 24 24">
+            <path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z" /></svg
+          ><input
+            id="c_code"
+            placeholder="الكود المرسل لك"
+            required
+            dir="ltr"
+            style="text-align: right"
+          />
+        </div>
+        <button class="go" type="submit">دخول إلى الكورس</button>
+        <div class="err" id="c_err"></div>
+      </form>
+    </div>
+
+    <!-- student course page -->
+    <div class="cpage hidden" id="cpage">
+      <div class="cphead">
+        <h2 id="cp_t"></h2>
+        <button class="back" id="cpback">رجوع ←</button>
+      </div>
+      <div id="cp_body"></div>
+    </div>
+
+    <!-- admin login -->
+    <div class="alog hidden" id="alog">
+      <form class="modal" id="f2">
+        <button type="button" class="x" id="alx">×</button>
+        <h3>دخول لوحة التحكم</h3>
+        <div class="sub">للمشرف فقط</div>
+        <div class="fld">
+          <svg class="i" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" /></svg
+          ><input
+            id="l_mail"
+            type="email"
+            placeholder="بريد المشرف"
+            dir="ltr"
+            style="text-align: right"
+          />
+        </div>
+        <div class="fld">
+          <svg class="i" viewBox="0 0 24 24">
+            <rect x="4" y="11" width="16" height="10" rx="2" />
+            <path d="M8 11V7a4 4 0 018 0v4" /></svg
+          ><input
+            id="l_pass"
+            type="password"
+            placeholder="كلمة المرور"
+            required
+            dir="ltr"
+            style="text-align: right"
+          />
+        </div>
+        <button class="go" type="submit">دخول</button>
+        <div class="err" id="l_err"></div>
+      </form>
+    </div>
+
+    <!-- admin app -->
+    <div id="admin" class="hidden">
+      <aside class="side">
+        <div class="lg">
+          <img src="assets/icon.png" alt="" /><b>STACK<span>ORA</span></b
+          ><small>Admin Panel</small>
+        </div>
+        <a data-v="dash" class="act"
+          ><svg class="i" viewBox="0 0 24 24">
+            <path
+              d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"
+            /></svg
+          >لوحة التحكم</a
+        >
+        <a data-v="reqs"
+          ><svg class="i" viewBox="0 0 24 24">
+            <circle cx="9" cy="8" r="4" />
+            <path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11l2 2 4-4" /></svg
+          >طلبات الاشتراك<span class="bd" id="bd1">0</span></a
+        >
+        <a data-v="courses"
+          ><svg class="i" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" /></svg
+          >الكورسات</a
+        >
+        <a data-v="students"
+          ><svg class="i" viewBox="0 0 24 24">
+            <circle cx="9" cy="8" r="4" />
+            <path d="M2 21c0-4 3-6 7-6s7 2 7 6" /></svg
+          >الطلاب</a
+        >
+        <a data-v="stats"
+          ><svg class="i" viewBox="0 0 24 24">
+            <path d="M5 21V10M12 21V4M19 21v-8" /></svg
+          >الإحصائيات</a
+        >
+        <a data-v="set"
+          ><svg class="i" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="3" />
+            <path
+              d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"
+            /></svg
+          >الإعدادات</a
+        >
+        <a class="out" id="logout"
+          ><svg class="i" viewBox="0 0 24 24">
+            <path
+              d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"
+            /></svg
+          >تسجيل الخروج</a
+        >
+      </aside>
+      <div class="main">
+        <div class="top">
+          <button class="bell" id="bell">
+            <svg class="i" viewBox="0 0 24 24">
+              <path
+                d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 004 0"
+              /></svg
+            ><i id="bd2">0</i>
+          </button>
+          <div class="who">
+            <div><small>أهلاً بك</small><b>Admin</b></div>
+            <div class="av">A</div>
+          </div>
+        </div>
+        <div class="pg" id="pg"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
